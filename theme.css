@@ -1,0 +1,62 @@
+:root {
+  /* =========================
+     COLORS
+  ========================= */
+  --bg-primary-color: rgb(17,17,17) ;      /*main background */
+  --bg-secondary-color: rgb(34,34,34); /* panels */
+  --bg-active-color: rgb(249, 242, 242);/* cards */
+  --bg-danger-color: rgb(237, 17, 17);
+  --bg-success-color: rgb(11, 199, 39);
+
+/* TEXT COLOR */
+
+  --text-primary-color: #f8fafc;
+  --text-secondary-color: #cbd5e1;
+  --text-tertiary-color: rgb(150 , 150 ,150);
+  --text-active-color: rgb(24,24,24);
+
+  /* =========================
+     FONT SIZE
+  ========================= */
+  --fs-sm: 0.875rem;   /* 14px */
+  --fs-md: 1rem;       /* 16px */
+  --fs-lg: 1.125rem;   /* 18px */
+  --fs-xl: 1.25rem;    /* 20px */
+  --fs-2xl: 1.5rem;    /* 24px */
+
+  /* =========================
+     PADDING
+  ========================= */
+  --p-sm: 0.5rem;      /* 8px */
+  --p-md: 1rem;        /* 16px */
+  --p-lg: 1.5rem;      /* 24px */
+  --p-xl: 2rem;        /* 32px */
+  --p-2xl: 3rem;       /* 48px */
+
+  /* =========================
+     MARGIN
+  ========================= */
+  --m-sm: 0.5rem;
+  --m-md: 1rem;
+  --m-lg: 1.5rem;
+  --m-xl: 2rem;
+  --m-2xl: 3rem;
+
+  /* =========================
+     GUTTER / GAP
+  ========================= */
+  --gutter-sm: 0.5rem;
+  --gutter-md: 1rem;
+  --gutter-lg: 1.5rem;
+  --gutter-xl: 2rem;
+  --gutter-2xl: 3rem;
+
+  /* =========================
+     BORDER RADIUS
+  ========================= */
+  --radius-sm: 0.375rem;  /* 6px */
+  --radius-md: 0.5rem;    /* 8px */
+  --radius-lg: 0.75rem;   /* 12px */
+  --radius-xl: 1rem;      /* 16px */
+  --radius-2xl: 1.5rem;   /* 24px */
+}
